@@ -1,6 +1,2 @@
-Mencionar las actividades realizadas respecto al curso y el desafío semanal
-¿Cómo enfrentaste el desafío?
-¿Fueron de utilidad los conceptos vistos en clases? ¿Por qué?
-¿Qué fue lo más complejo del desafío y cómo lo desarrollaste?
-Si no alcanzaste a realizar todo ¿A qué se debió? ¿Qué acciones podrías realizar para enfrentar estas dificultades?
-¿Qué aprendizajes obtuviste al realizar el desafío?
+
+El desafío de la primera capacitación fue poder armar el duckiebot y hecharlo a andar. Para enfrentar el desafío del armado fue de gran ayuda el material expuesto en la presentación, donde se detallaban de manera visual los pasos a seguir. Lo más complejo a la hora de armar el duckiebot fue alinear de manera correcta el chasis con los circuitos. Con respecto al movimiento, los profesores auxiliares nos ayudaron a conectar el control al duckiebot. Pude poner en acción al duckiebot, llevando a cabo carreras en la duckietown, al principio me costo acostumbrarme a que no se puede avanzar y girar simultaneamente, pero después de un rato logré agarrar el movimiento y ganar varias carreras. Del armado del duckiebot aprendí que es mejor atornillar despacio los componentes de un armado, porque en caso de haber algún error de construcción se pueda desarmar y corregir fácilmenete.
