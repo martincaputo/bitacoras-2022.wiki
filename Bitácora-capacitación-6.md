@@ -1,0 +1,1 @@
+En esta capacitación, gracias a la astucia de mis compañeros de equipo, pudimos rápidamente ponernos al día con las capacitaciones anteriores. Primero integramos el detector de amarillos, aunque lo icimos en HSV 
