@@ -1,1 +1,1 @@
-El desafío en esta capacitación 
+El desafío en esta capacitación fue avanzar con la capacitación 6 y 7. Pudimos terminar la 5 rápidamente. 
