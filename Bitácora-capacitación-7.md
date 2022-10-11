@@ -1,1 +1,1 @@
-El desafío en esta capacitación fue avanzar con la capacitación 6 y 7. Pudimos terminar la 5 rápidamente. 
+Lo más desafiante fue implementar el programa entrenado que nos dieron los auxiliares, donde se podía detectar patos usando machine learning. No sabíamos muy bien como y donde hacerlo correr y no pudimos terminar la implementación debido a un error en nuestro código.
